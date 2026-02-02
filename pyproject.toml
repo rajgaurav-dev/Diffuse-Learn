@@ -1,0 +1,11 @@
+[project]
+name = "diffuse-learn"
+version = "0.1.0"
+description = "Learning diffusion models and Stable Diffusion from scratch"
+requires-python = ">=3.10"
+
+dependencies = [
+  "torch",
+  "torchvision",
+  "torchaudio"
+]
